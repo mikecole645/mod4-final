@@ -1,0 +1,1157 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+/*Overall styles*/
+
+* {
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+  border-style: solid;
+  border-width: 0px;
+  border-color: rgb(226, 232, 240);
+  font-family: "Lato", sans-serif;
+}
+
+.purple {
+  color: rgb(119, 26, 206);
+}
+
+/*Overall styles*/
+
+/*nav*/
+
+.nav__links {
+  height: 20vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav__bar {
+  padding-left: 300px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.treact {
+  font-size: 22px;
+  font-weight: bolder;
+}
+
+.icon__square {
+  color: rgb(119, 26, 206);
+  height: 20px;
+  padding-right: 5px;
+}
+
+a {
+  padding-left: 30px;
+  text-decoration: none;
+  color: rgb(80, 80, 107);
+}
+
+.nav__link--login {
+  padding-left: 50px;
+}
+
+.nav__link--sign-up {
+  padding-left: 25px;
+}
+
+.btn__sign-up {
+  background-color: rgb(119, 26, 206);
+  color: white;
+  padding: 0px;
+  border-radius: 20px;
+  width: 100px;
+  height: 40px;
+}
+
+/*nav*/
+
+/*section2*/
+
+header {
+  padding-top: 100px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sect1__h1 {
+  font-size: 53px;
+}
+
+.sect1__p1 {
+  color: rgb(80, 80, 107);
+  font-size: 17px;
+  padding-top: 35px;
+}
+
+.form {
+  border: 1px solid rgb(229, 229, 235);
+  margin-top: 30px;
+  padding: 4px;
+  height: 60px;
+  border-radius: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.form__email {
+  padding-left: 30px;
+  color: rgb(229, 229, 235);
+  opacity: 0.5;
+}
+
+.form__email--button {
+  background-color: rgb(119, 26, 206);
+  color: white;
+  margin-left: 100px;
+  padding: 7px;
+  border-radius: 25px;
+  width: 150px;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.sect1_p2 {
+  margin-top: 100px;
+  font-size: 13px;
+  color: rgb(80, 80, 107);
+  opacity: 0.7;
+}
+
+.brands {
+  margin-top: 20px;
+  width: 40px;
+}
+
+.sect1__img {
+  width: 40vw;
+}
+
+/*section2*/
+
+/*section3*/
+
+.sect3__container {
+  margin-top: 150px;
+}
+
+.sect3__text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.sec3__h5 {
+  font-size: 15px;
+}
+
+.sec3__h1 {
+  margin-top: 25px;
+  font-size: 50px;
+}
+
+.sec3__p1 {
+  margin-top: 25px;
+  color: rgb(80, 80, 107);
+  opacity: 0.7;
+  line-height: 1.7;
+  font-size: 17px;
+}
+
+.sect3__part2 {
+  margin-top: 70px;
+  width: 100vh;
+  line-height: 1.7;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.icon__secure {
+  margin-right: 15px;
+  border: solid 1px rgb(229, 229, 235);
+  color: rgb(119, 26, 206);
+  font-size: 30px;
+  padding: 15px;
+  border-radius: 50%;
+}
+
+.sect3__secure {
+  display: flex;
+}
+
+.sect3__box {
+  width: 150px;
+}
+
+.sect3__h3 {
+  font-size: 25px;
+}
+
+.sect3__p2 {
+  margin-top: 8px;
+  color: rgb(80, 80, 107);
+  opacity: 0.7;
+  line-height: 1.7;
+}
+
+.bottom__row {
+  margin-top: 50px;
+}
+
+/*I wanted to use position: absolute and relative here but I'm not sure where to put it, or maybe I would have to rearrange the whole html structure...*/
+
+.bottom__row--icon {
+  margin-top: 50px;
+}
+
+/*section3*/
+
+/*section4*/
+
+.sect4__full {
+  margin-top: 200px;
+  display: flex;
+  flex-direction: row;
+}
+
+.sect4__container {
+  width: 30vh;
+}
+
+.sect4__img {
+  width: 60vh;
+}
+
+.sect4__h3 {
+  font-size: 14px;
+}
+
+.sect4__h1 {
+  margin-top: 18px;
+  font-weight: 800;
+  width: 50vh;
+  font-size: 40px;
+}
+
+.sect4__p1 {
+  margin-top: 18px;
+  width: 45vh;
+}
+
+.sect4__button {
+  background-color: rgb(119, 26, 206);
+  color: white;
+  margin-top: 30px;
+  padding: 10px;
+  border-radius: 25px;
+  width: 130px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/*section4*/
+
+/*section5*/
+
+.sect5 {
+  margin-top: 275px;
+  display: flex;
+  flex-direction: row;
+}
+
+.sect5__img {
+  width: 40vh;
+}
+
+.sect5__h6 {
+  font-size: 15px;
+}
+
+.sect5__h1 {
+  font-size: 50px;
+  font-weight: 800;
+  margin-top: 12px;
+}
+
+.register__wrapper {
+  display: flex;
+  width: 40vh;
+  margin-right: 170px;
+  margin-top: 40px;
+}
+
+.register__h3 {
+  font-size: 35px;
+  margin-right: 20px;
+  color: rgb(169, 169, 177);
+  opacity: 0.7;
+}
+
+.register_names {
+  font-size: 23px;
+}
+
+.register_para {
+  color: rgb(120, 120, 129);
+  opacity: 0.7;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/*section5*/
+
+/*section6*/
+
+.sect6 {
+  margin-top: 180px;
+  display: flex;
+}
+
+.sect6__pt1 {
+  width: 40vh;
+}
+
+.sect6__pt1--pt2 {
+  display: flex;
+  margin-top: 30px;
+}
+
+.part2__split {
+  display: flex;
+  justify-content: space-around;
+}
+
+.sicon {
+  margin-right: 10px;
+  transform: translateY(-4px);
+  border: solid 1px rgb(165, 233, 196);
+  font-size: 20px;
+  border-radius: 50%;
+  padding: 5px;
+  background-color: rgb(165, 233, 196);
+  color: rgb(59, 146, 98);
+}
+
+.bicon {
+  margin-right: 10px;
+  transform: translateY(-4px);
+  border: solid 1px rgb(228, 152, 129);
+  font-size: 20px;
+  border-radius: 50%;
+  padding: 5px;
+  background-color: rgb(228, 152, 129);
+  color: rgb(151, 74, 51);
+}
+
+.afford {
+  margin-right: 60px;
+}
+
+.sect6__para {
+  margin-top: 15px;
+  color: rgb(120, 120, 129);
+  opacity: 0.7;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.sect6__button {
+  background-color: rgb(119, 26, 206);
+  color: white;
+  margin-top: 50px;
+  padding: 10px;
+  border-radius: 25px;
+  width: 130px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.value {
+  font-size: 20px;
+}
+
+.sect6__h1 {
+  margin-top: 12px;
+  font-weight: 800;
+  width: 50vh;
+  font-size: 40px;
+}
+
+.sect6__full-para {
+  margin-top: 15px;
+  color: rgb(120, 120, 129);
+  opacity: 0.7;
+  margin-top: 10px;
+  font-size: 18px;
+  width: 50vh;
+}
+
+.sect6__img {
+  width: 30vh;
+}
+
+/*section6*/
+
+/*section7*/
+
+.sect7 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  margin-top: 225px;
+}
+
+.sect7__line1 {
+  margin-left: 240px;
+  font-size: 15px;
+}
+
+.sect7__line2 {
+  margin-top: 18px;
+  font-size: 45px;
+  font-weight: 800;
+}
+
+.sect7__line3 {
+  margin-top: 20px;
+  width: 50vh;
+  font-size: 18px;
+  color: rgb(120, 120, 129);
+  opacity: 0.7;
+  line-height: 1.7;
+}
+
+.plans {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 30px;
+  width: 75vh;
+}
+
+.card {
+  border: solid 2px rgb(120, 120, 129);
+  border-radius: 10px;
+  padding: 10px;
+  width: 35vh;
+  height: 40vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 10px;
+  overflow: hidden;
+}
+
+.card2 {
+  background: linear-gradient(to right, rgb(77, 77, 192), rgb(159, 159, 252));
+  color: white;
+}
+
+/*I can't get the line at the top to reach that left corner.*/
+.horizontal-line {
+  border: none;
+  height: 9px;
+  background: linear-gradient(to right, rgb(55, 180, 189), rgb(240, 247, 243));
+  width: 40vh;
+  opacity: 0.7;
+
+  transform: translateY(-45px);
+}
+
+.horizontal3-line {
+  border: none;
+  height: 9px;
+  background: linear-gradient(to right, rgb(160, 63, 25), rgb(235, 185, 165));
+  width: 40vh;
+  opacity: 0.7;
+
+  transform: translateY(-45px);
+}
+
+.card__l1 {
+  transform: translateY(-30px);
+  font-size: 17px;
+}
+
+.card__l2 {
+  transform: translateY(-25px);
+  font-size: 35px;
+}
+
+.card__l3 {
+  transform: translateY(-25px);
+  font-size: 16px;
+  color: rgb(120, 120, 129);
+  opacity: 0.7;
+}
+
+.card2__l3 {
+  transform: translateY(-25px);
+  font-size: 16px;
+  color: rgb(255, 255, 255);
+  opacity: 0.9;
+}
+
+.horizontal-line1 {
+  border: none;
+  height: 2px;
+  background-color: rgb(187, 192, 196);
+  width: 100%;
+  opacity: 0.7;
+
+  transform: translateY(-15px);
+}
+
+.card__l4 {
+  font-size: 16px;
+}
+
+.card__l5 {
+  transform: translateY(10px);
+  font-size: 16px;
+  color: rgb(120, 120, 129);
+  opacity: 0.7;
+}
+
+.card__l6 {
+  transform: translateY(10px);
+  font-size: 16px;
+  color: rgb(120, 120, 129);
+  opacity: 0.7;
+}
+
+.card__l7 {
+  transform: translateY(10px);
+  font-size: 16px;
+  color: rgb(120, 120, 129);
+  opacity: 0.7;
+}
+
+.card__l8 {
+  transform: translateY(10px);
+  font-size: 16px;
+  color: rgb(120, 120, 129);
+  opacity: 0.7;
+}
+
+.card2__l5 {
+  transform: translateY(10px);
+  font-size: 16px;
+  color: rgb(255, 255, 255);
+  opacity: 0.9;
+}
+
+.card2__l6 {
+  transform: translateY(10px);
+  font-size: 16px;
+  color: rgb(255, 255, 255);
+  opacity: 0.9;
+}
+
+.card2__l7 {
+  transform: translateY(10px);
+  font-size: 16px;
+  color: rgb(255, 255, 255);
+  opacity: 0.9;
+}
+
+.card2__l8 {
+  transform: translateY(10px);
+  font-size: 16px;
+  color: rgb(255, 255, 255);
+  opacity: 0.9;
+}
+
+.horizontal-line2 {
+  border: none;
+  height: 2px;
+  background-color: rgb(187, 192, 196);
+  width: 100%;
+  opacity: 0.7;
+
+  transform: translateY(30px);
+}
+
+.card__l9 {
+  background: linear-gradient(to right, rgb(55, 180, 189), rgb(240, 247, 243));
+  color: white;
+  margin-top: 50px;
+  padding: 10px;
+  border-radius: 25px;
+  width: 130px;
+  font-size: 15px;
+  font-weight: bold;
+  transform: translateY(15px);
+}
+
+.card2__l9 {
+  background-color: white;
+  color: rgb(119, 26, 206);
+  margin-top: 50px;
+  padding: 10px;
+  border-radius: 25px;
+  width: 130px;
+  font-size: 15px;
+  font-weight: bold;
+  transform: translateY(15px);
+}
+
+.card3__l9 {
+  background: linear-gradient(to right, rgb(160, 63, 25), rgb(235, 185, 165));
+  color: white;
+  margin-top: 50px;
+  padding: 10px;
+  border-radius: 25px;
+  width: 130px;
+  font-size: 15px;
+  font-weight: bold;
+  transform: translateY(15px);
+}
+
+/*section7*/
+
+/*section8*/
+
+.sect8 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 70px;
+  margin-top: 170px;
+}
+
+.sect8__img {
+  width: 50vh;
+  padding: 20px;
+}
+
+.sect8__h5 {
+  font-size: 15px;
+}
+.sect8__h1 {
+  margin-top: 15px;
+  font-size: 50px;
+  font-weight: 900;
+}
+
+.sect8__p1 {
+  margin-top: 25px;
+  font-size: 17px;
+  color: rgb(80, 80, 107);
+  opacity: 0.7;
+  line-height: 1.6;
+}
+
+.sect8__p2 {
+  margin-top: 25px;
+  font-size: 17px;
+  color: rgb(3, 3, 3);
+  opacity: 0.8;
+  line-height: 1.6;
+}
+
+.stars {
+  margin-top: 40px;
+  color: rgb(245, 223, 31);
+}
+
+.sect8__h4 {
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+.slider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 40px auto;
+}
+
+.sect8__img2 {
+  border-radius: 50%;
+  width: 75px;
+  transform: translateX(-40px);
+}
+
+.sect8__img--text {
+  transform: translateX(-80px);
+}
+
+.sect8__btn1 {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+
+  background-color: rgb(240, 241, 252);
+  color: rgb(119, 26, 206);
+  cursor: pointer;
+}
+
+.sect8__btn1:hover {
+  background-color: rgb(185, 186, 196);
+  color: rgb(83, 17, 145);
+}
+
+.btn__left {
+  width: 25px;
+  height: 25px;
+  padding: 5px;
+}
+
+.btn__translate {
+  transform: translateX(35px);
+}
+
+/*section8*/
+
+/*section9*/
+
+.sect9 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.faqs {
+  transform: translateX(270px);
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.question {
+  transform: translateX(120px);
+  margin-bottom: 20px;
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.sect9__para1 {
+  color: rgb(80, 80, 107);
+  opacity: 0.7;
+  margin-bottom: 75px;
+}
+
+dl {
+  background-color: rgb(230, 234, 240);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.question__wrapper {
+  display: flex;
+}
+
+dt {
+  font-weight: bold;
+  color: #474646;
+  margin-right: 400px;
+}
+
+/*button menu list*/
+
+.btn__menu {
+  background-color: transparent;
+  font-size: 30px;
+  transform: translateY(-10px);
+  color: black;
+  border: none;
+  cursor: pointer;
+  display: flex;
+}
+
+.btn__menu--closed {
+  background-color: transparent;
+  font-size: 30px;
+  transform: translateY(-65px) translateX(698px) rotate(180deg);
+
+  color: black;
+  border: none;
+}
+
+.menu__backdrop {
+  position: absolute;
+  background-color: rgb(230, 234, 240);
+  transform: translateX(-20px);
+  height: 100px;
+  width: 740px;
+  z-index: 100;
+  border-radius: 20px;
+  display: none;
+}
+
+.btn__menu2 {
+  background-color: transparent;
+  font-size: 30px;
+  transform: translateY(-10px) translateX(-77px);
+  color: black;
+  border: none;
+  cursor: pointer;
+  display: flex;
+}
+
+.btn__menu--closed2 {
+  background-color: transparent;
+  font-size: 30px;
+  transform: translateY(-63px) translateX(819px) rotate(180deg);
+
+  color: black;
+  border: none;
+}
+
+.menu__backdrop2 {
+  position: absolute;
+  background-color: rgb(230, 234, 240);
+  transform: translateX(-20px);
+  height: 100px;
+  width: 740px;
+  z-index: 100;
+  border-radius: 20px;
+  display: none;
+}
+
+.btn__menu3 {
+  background-color: transparent;
+  font-size: 30px;
+  transform: translateY(-10px) translateX(-42px);
+  color: black;
+  border: none;
+  cursor: pointer;
+  display: flex;
+}
+
+.btn__menu--closed3 {
+  background-color: transparent;
+  font-size: 30px;
+  transform: translateY(-63px) translateX(819px) rotate(180deg);
+
+  color: black;
+  border: none;
+}
+
+.menu__backdrop3 {
+  position: absolute;
+  background-color: rgb(230, 234, 240);
+  transform: translateX(-20px);
+  height: 100px;
+  width: 740px;
+  z-index: 100;
+  border-radius: 20px;
+  display: none;
+}
+
+.btn__menu4 {
+  background-color: transparent;
+  font-size: 30px;
+  transform: translateY(-10px) translateX(-65px);
+  color: black;
+  border: none;
+  cursor: pointer;
+  display: flex;
+}
+
+.btn__menu--closed4 {
+  background-color: transparent;
+  font-size: 30px;
+  transform: translateY(-65px) translateX(822px) rotate(180deg);
+
+  color: black;
+  border: none;
+}
+
+.menu__backdrop4 {
+  position: absolute;
+  background-color: rgb(230, 234, 240);
+  transform: translateX(-20px);
+  height: 100px;
+  width: 740px;
+  z-index: 100;
+  border-radius: 20px;
+  display: none;
+}
+
+.btn__menu5 {
+  background-color: transparent;
+  font-size: 30px;
+  transform: translateY(-10px) translateX(-38px);
+  color: black;
+  border: none;
+  cursor: pointer;
+  display: flex;
+}
+
+.btn__menu--closed5 {
+  background-color: transparent;
+  font-size: 30px;
+  transform: translateY(-65px) translateX(823px) rotate(180deg);
+
+  color: black;
+  border: none;
+}
+
+.menu__backdrop5 {
+  position: absolute;
+  background-color: rgb(230, 234, 240);
+  transform: translateX(-20px);
+  height: 100px;
+  width: 740px;
+  z-index: 100;
+  border-radius: 20px;
+  display: none;
+}
+
+.btn__menu6 {
+  background-color: transparent;
+  font-size: 30px;
+  transform: translateY(-10px) translateX(-33px);
+  color: black;
+  border: none;
+  cursor: pointer;
+  display: flex;
+}
+
+.btn__menu--closed6 {
+  background-color: transparent;
+  font-size: 30px;
+  transform: translateY(-65px) translateX(823px) rotate(180deg);
+
+  color: black;
+  border: none;
+}
+
+.menu__backdrop6 {
+  position: absolute;
+  background-color: rgb(230, 234, 240);
+  transform: translateX(-20px);
+  height: 100px;
+  width: 740px;
+  z-index: 100;
+  border-radius: 20px;
+  display: none;
+}
+
+/*button menu list end*/
+
+.menu__list {
+  padding-top: 10px;
+  line-height: 1.7;
+}
+
+.menu__open .menu__backdrop {
+  display: flex;
+}
+
+.menu__open .btn__menu {
+  display: none;
+}
+
+.menu__open2 .btn__menu2 {
+  display: none;
+}
+
+.menu__open2 .menu__backdrop2 {
+  display: flex;
+}
+
+.menu__open3 .menu__backdrop3 {
+  display: flex;
+}
+
+.menu__open3 .btn__menu3 {
+  display: none;
+}
+
+.menu__open4 .btn__menu4 {
+  display: none;
+}
+
+.menu__open4 .menu__backdrop4 {
+  display: flex;
+}
+
+.menu__open5 .menu__backdrop5 {
+  display: flex;
+}
+
+.menu__open5 .btn__menu5 {
+  display: none;
+}
+
+.menu__open6 .btn__menu6 {
+  display: none;
+}
+
+.menu__open6 .menu__backdrop6 {
+  display: flex;
+}
+
+dd {
+  margin-top: 10px;
+  transform: translateX(-10px);
+  color: #666;
+}
+
+/*section9*/
+
+/*section10*/
+
+.sect10__wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(138, 123, 221);
+  color: white;
+  width: 90vh;
+  height: 23vh;
+  margin-top: 170px;
+  padding: 80px;
+}
+
+.sect10__h3 {
+  font-size: 25px;
+  width: 40vh;
+  line-height: 1.5;
+  font-weight: 700;
+}
+
+.s10b1 {
+  background-color: rgb(245, 124, 68);
+  color: white;
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 30px;
+  width: 130px;
+  font-size: 15px;
+  font-weight: bold;
+  transform: translateY(-25px);
+  margin-right: 20px;
+}
+
+.s10b2 {
+  background-color: rgb(119, 26, 206);
+  color: white;
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 30px;
+  width: 130px;
+  font-size: 15px;
+  font-weight: bold;
+  transform: translateY(-25px);
+  border: solid 1px white;
+}
+
+/*section10*/
+
+/*section11*/
+
+.sect11 {
+  display: flex;
+  justify-content: row;
+  align-items: row;
+  margin: 100px auto;
+  width: 90vh;
+  line-height: 1.7;
+  transform: translateY(60px);
+  color: white;
+}
+
+.s11list {
+  list-style: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.s11h5 {
+  margin-bottom: 20px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.s11bg {
+  background-color: rgb(119, 26, 206);
+}
+
+.s11horizontal-line {
+  border: none;
+  height: 9px;
+  background-color: rgb(186, 115, 252);
+  width: 90vh;
+  height: 2px;
+}
+
+.s11pt2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px auto;
+  padding: 30px;
+  transform: translateY(-20px);
+}
+
+.s11square {
+  font-size: 50px;
+  transform: translateX(51px);
+  color: White;
+}
+
+.t {
+  transform: translateX(-250px);
+  font-size: 25px;
+  font-weight: 600;
+  color: rgb(119, 26, 206);
+}
+
+.s11pt2h4 {
+  color: white;
+  font-size: 22px;
+  font-weight: 800;
+  transform: translateX(-30px);
+}
+
+.crp {
+  color: white;
+  font-size: 14px;
+  transform: translateX(-60px);
+}
+
+.fb__btn {
+  background-color: white;
+  padding: 5px;
+  font-size: 15px;
+  border-radius: 50%;
+}
+
+.fb__btn1 {
+  transform: translateX(33px);
+}
+
+.fb__btn2 {
+  transform: translateX(-20px);
+}
+
+.fb__btn3 {
+  transform: translateX(-70px);
+}
+/*section11*/
+
+/*making site responsive*/
+
+/*smaller screens*/
+
+@media (max-width: 1164px) {
+  .sect1__img {
+  }
+}
