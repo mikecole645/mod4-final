@@ -81,6 +81,10 @@ header {
   align-items: center;
 }
 
+.sect1__div {
+  width: 50vh;
+}
+
 .sect1__h1 {
   font-size: 53px;
 }
@@ -182,6 +186,7 @@ header {
   font-size: 30px;
   padding: 15px;
   border-radius: 50%;
+  animation: slideIn 1s ease-in-out;
 }
 
 .sect3__secure {
@@ -194,6 +199,7 @@ header {
 
 .sect3__h3 {
   font-size: 25px;
+  animation: slideIn 1s ease-out;
 }
 
 .sect3__p2 {
@@ -201,6 +207,7 @@ header {
   color: rgb(80, 80, 107);
   opacity: 0.7;
   line-height: 1.7;
+  animation: slideIn 1s ease-out;
 }
 
 .bottom__row {
@@ -228,7 +235,7 @@ header {
 }
 
 .sect4__img {
-  width: 60vh;
+  width: 50vh;
 }
 
 .sect4__h3 {
@@ -274,6 +281,10 @@ header {
 
 .sect5__h6 {
   font-size: 15px;
+}
+
+.sect5__pt2 {
+  width: 50vh;
 }
 
 .sect5__h1 {
@@ -452,11 +463,13 @@ header {
   align-items: center;
   margin: 10px;
   overflow: hidden;
+  animation: slideIn 1s ease-out;
 }
 
 .card2 {
   background: linear-gradient(to right, rgb(77, 77, 192), rgb(159, 159, 252));
   color: white;
+  animation: slideIn 1.5s ease-out;
 }
 
 /*I can't get the line at the top to reach that left corner.*/
@@ -638,6 +651,11 @@ header {
   padding: 20px;
 }
 
+.sect8__pt2 {
+  width: 50vh;
+  padding: 10px;
+}
+
 .sect8__h5 {
   font-size: 15px;
 }
@@ -682,12 +700,12 @@ header {
 
 .sect8__img2 {
   border-radius: 50%;
-  width: 75px;
+  width: 10vh;
   transform: translateX(-40px);
 }
 
 .sect8__img--text {
-  transform: translateX(-80px);
+  transform: translateX(-45px);
 }
 
 .sect8__btn1 {
@@ -699,8 +717,28 @@ header {
   color: rgb(119, 26, 206);
   cursor: pointer;
 }
+.sect8__btn2 {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+
+  background-color: rgb(240, 241, 252);
+  color: rgb(119, 26, 206);
+  cursor: pointer;
+}
 
 .sect8__btn1:hover {
+  background-color: rgb(185, 186, 196);
+  color: rgb(83, 17, 145);
+}
+
+.btn__left {
+  width: 25px;
+  height: 25px;
+  padding: 5px;
+}
+
+.sect8__btn2:hover {
   background-color: rgb(185, 186, 196);
   color: rgb(83, 17, 145);
 }
@@ -749,10 +787,13 @@ dl {
   background-color: rgb(230, 234, 240);
   padding: 20px;
   border-radius: 8px;
+  width: 80vh;
+  display: flex;
 }
 
 .question__wrapper {
   display: flex;
+  justify-content: center;
 }
 
 dt {
@@ -766,18 +807,17 @@ dt {
 .btn__menu {
   background-color: transparent;
   font-size: 30px;
-  transform: translateY(-10px);
+  transform: rotate(270deg);
   color: black;
   border: none;
   cursor: pointer;
-  display: flex;
 }
 
 .btn__menu--closed {
   background-color: transparent;
   font-size: 30px;
-  transform: translateY(-65px) translateX(698px) rotate(180deg);
-
+  transform: translateY(-70px) translateX(675px);
+  cursor: pointer;
   color: black;
   border: none;
 }
@@ -785,9 +825,9 @@ dt {
 .menu__backdrop {
   position: absolute;
   background-color: rgb(230, 234, 240);
-  transform: translateX(-20px);
+  transform: translateX(-20px) translateY(40px);
   height: 100px;
-  width: 740px;
+  width: 80vh;
   z-index: 100;
   border-radius: 20px;
   display: none;
@@ -796,7 +836,7 @@ dt {
 .btn__menu2 {
   background-color: transparent;
   font-size: 30px;
-  transform: translateY(-10px) translateX(-77px);
+  transform: rotate(270deg);
   color: black;
   border: none;
   cursor: pointer;
@@ -806,8 +846,8 @@ dt {
 .btn__menu--closed2 {
   background-color: transparent;
   font-size: 30px;
-  transform: translateY(-63px) translateX(819px) rotate(180deg);
-
+  transform: translateY(-70px) translateX(670px);
+  cursor: pointer;
   color: black;
   border: none;
 }
@@ -815,9 +855,9 @@ dt {
 .menu__backdrop2 {
   position: absolute;
   background-color: rgb(230, 234, 240);
-  transform: translateX(-20px);
+  transform: translateX(-20px) translateY(40px);
   height: 100px;
-  width: 740px;
+  width: 80vh;
   z-index: 100;
   border-radius: 20px;
   display: none;
@@ -826,7 +866,7 @@ dt {
 .btn__menu3 {
   background-color: transparent;
   font-size: 30px;
-  transform: translateY(-10px) translateX(-42px);
+  transform: rotate(270deg);
   color: black;
   border: none;
   cursor: pointer;
@@ -836,8 +876,8 @@ dt {
 .btn__menu--closed3 {
   background-color: transparent;
   font-size: 30px;
-  transform: translateY(-63px) translateX(819px) rotate(180deg);
-
+  transform: translateY(-70px) translateX(670px);
+  cursor: pointer;
   color: black;
   border: none;
 }
@@ -845,9 +885,9 @@ dt {
 .menu__backdrop3 {
   position: absolute;
   background-color: rgb(230, 234, 240);
-  transform: translateX(-20px);
+  transform: translateX(-20px) translateY(40px);
   height: 100px;
-  width: 740px;
+  width: 80vh;
   z-index: 100;
   border-radius: 20px;
   display: none;
@@ -856,7 +896,7 @@ dt {
 .btn__menu4 {
   background-color: transparent;
   font-size: 30px;
-  transform: translateY(-10px) translateX(-65px);
+  transform: rotate(270deg);
   color: black;
   border: none;
   cursor: pointer;
@@ -866,8 +906,8 @@ dt {
 .btn__menu--closed4 {
   background-color: transparent;
   font-size: 30px;
-  transform: translateY(-65px) translateX(822px) rotate(180deg);
-
+  transform: translateY(-70px) translateX(670px);
+  cursor: pointer;
   color: black;
   border: none;
 }
@@ -875,9 +915,9 @@ dt {
 .menu__backdrop4 {
   position: absolute;
   background-color: rgb(230, 234, 240);
-  transform: translateX(-20px);
+  transform: translateX(-20px) translateY(40px);
   height: 100px;
-  width: 740px;
+  width: 80vh;
   z-index: 100;
   border-radius: 20px;
   display: none;
@@ -886,7 +926,7 @@ dt {
 .btn__menu5 {
   background-color: transparent;
   font-size: 30px;
-  transform: translateY(-10px) translateX(-38px);
+  transform: rotate(270deg);
   color: black;
   border: none;
   cursor: pointer;
@@ -896,7 +936,8 @@ dt {
 .btn__menu--closed5 {
   background-color: transparent;
   font-size: 30px;
-  transform: translateY(-65px) translateX(823px) rotate(180deg);
+  transform: translateY(-70px) translateX(670px);
+  cursor: pointer;
 
   color: black;
   border: none;
@@ -905,9 +946,9 @@ dt {
 .menu__backdrop5 {
   position: absolute;
   background-color: rgb(230, 234, 240);
-  transform: translateX(-20px);
+  transform: translateX(-20px) translateY(40px);
   height: 100px;
-  width: 740px;
+  width: 80vh;
   z-index: 100;
   border-radius: 20px;
   display: none;
@@ -916,7 +957,7 @@ dt {
 .btn__menu6 {
   background-color: transparent;
   font-size: 30px;
-  transform: translateY(-10px) translateX(-33px);
+  transform: rotate(270deg);
   color: black;
   border: none;
   cursor: pointer;
@@ -926,7 +967,8 @@ dt {
 .btn__menu--closed6 {
   background-color: transparent;
   font-size: 30px;
-  transform: translateY(-65px) translateX(823px) rotate(180deg);
+  transform: translateY(-70px) translateX(670px);
+  cursor: pointer;
 
   color: black;
   border: none;
@@ -935,9 +977,9 @@ dt {
 .menu__backdrop6 {
   position: absolute;
   background-color: rgb(230, 234, 240);
-  transform: translateX(-20px);
+  transform: translateX(-20px) translateY(40px);
   height: 100px;
-  width: 740px;
+  width: 80vh;
   z-index: 100;
   border-radius: 20px;
   display: none;
@@ -1018,6 +1060,7 @@ dd {
   height: 23vh;
   margin-top: 170px;
   padding: 80px;
+  animation: slideIn 1s ease-out;
 }
 
 .sect10__h3 {
@@ -1033,7 +1076,7 @@ dd {
   margin-top: 30px;
   padding: 20px;
   border-radius: 30px;
-  width: 130px;
+  width: 15vh;
   font-size: 15px;
   font-weight: bold;
   transform: translateY(-25px);
@@ -1046,7 +1089,7 @@ dd {
   margin-top: 30px;
   padding: 20px;
   border-radius: 30px;
-  width: 130px;
+  width: 15vh;
   font-size: 15px;
   font-weight: bold;
   transform: translateY(-25px);
@@ -1118,7 +1161,7 @@ dd {
   color: white;
   font-size: 22px;
   font-weight: 800;
-  transform: translateX(-30px);
+  transform: translateX(-1 0px);
 }
 
 .crp {
@@ -1147,11 +1190,157 @@ dd {
 }
 /*section11*/
 
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
 /*making site responsive*/
 
 /*smaller screens*/
 
-@media (max-width: 1164px) {
+@media (max-width: 1600px) {
+}
+
+@media (max-width: 1024px) {
+  .nav__bar {
+    padding-left: 100px;
+    font-size: 13px;
+    font-weight: bold;
+  }
+
+  .sect1__div {
+    width: 45vh;
+  }
+
+  .sect4__h1 {
+    margin-top: 18px;
+    font-weight: 800;
+    width: 50vh;
+    font-size: 40px;
+  }
+
+  .sect4__img {
+    width: 40vh;
+  }
+
+  .sect5__img {
+    width: 30vh;
+  }
+
+  .sect5__pt2 {
+    width: 55vh;
+  }
+
+  .sect6__pt1 {
+    width: 60vh;
+  }
+
+  .sect6__img {
+    width: 20vh;
+  }
+}
+
+/*tablet screens 768 px*/
+
+@media (max-width: 768px) {
+  .nav__bar {
+    padding-left: 100px;
+    font-size: 13px;
+    font-weight: bold;
+  }
+
+  .sect1__div {
+    width: 100vh;
+  }
+
+  .sect1__h1 {
+    width: 50vh;
+  }
+
+  .sect1__p1 {
+    width: 50vh;
+  }
+
   .sect1__img {
+    width: 0vh;
+  }
+
+  .form1 {
+    width: 50vh;
+    margin-top: 30px;
+  }
+
+  .sect1__pt2 {
+    width: 100vh;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .sect1__p2 {
+    width: 30vh;
+    margin-top: 30px;
+  }
+
+  .sect1__brands {
+    width: 20vh;
+  }
+
+  .sect3__part2 {
+    margin-top: 70px;
+    width: 40vh;
+    line-height: 1.7;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .sect3__h3 {
+    margin-top: 20px;
+  }
+
+  .icon__secure {
+    margin-top: 10px;
+  }
+
+  .bottom__row--icon {
+    transform: translateY(50px);
+  }
+
+  .sect4__container {
+    width: 20vh;
+  }
+
+  .sect4__img {
+    width: 0vh;
+  }
+
+  .sect5__img {
+    width: 0vh;
+  }
+
+  .sect6__img {
+    width: 0vh;
+  }
+
+  .sect6__pt1 {
+    width: 30vh;
+  }
+
+  .sect8__img {
+    width: 0vh;
+  }
+
+  dl {
+    width: 75vh;
+  }
+
+  .sect10__wrapper {
+    height: 10vh;
   }
 }
