@@ -46,3 +46,13 @@ function closeMenu6() {
   document.body.classList.remove('menu__open6')
 }
 
+
+function openNav() {
+  document.body.classList +=" nav__open"
+}
+
+function closeNav() {
+  document.body.classList.remove('nav__open')
+}
+
+

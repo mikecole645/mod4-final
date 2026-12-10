@@ -27,7 +27,7 @@
           
           <a href="#" class="nav__link nav__link--treact"> 
          
-            <i class="fa-solid fa-square icon__square"></i>
+            <img class="t__logo" src="images/t_logo.svg">
          
             <span class="treact">Treact</span>
           </a>
@@ -58,16 +58,40 @@
 
           </div>
           
-        </div>
-        </nav>
+        
 
-        <header>
+        <button class="nav__button" onclick="openNav()">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+       <div class="nav__backdrop">
+
+         <button class="nav__button nav__button2" onclick="closeNav()">
+      <i class="fa-solid fa-bars "></i>
+    </button>
+
+       <ul class="nav__backdrop--links">
+        <li class="nav__backdrop--list"> <a href="#about" class="nav__backdrop--link">About</a> </li>
+      
+        <li class="nav__backdrop--list"> <a href="#blog" class="nav__backdrop--link">Blog</a> </li> 
+        <li class="nav__backdrop--list"> <a href="#pricing" class="nav__backdrop--link">Pricing</a> </li>
+        <li class="nav__backdrop--list"> <a href="#contact" class="nav__backdrop--link">Contact Us</a> </li>
+        <li class="nav__backdrop--list"> <a href="login" class="nav__backdrop--link">Login</a> </li>
+        <li class="nav__backdrop--list"> <a href="#signup" class="nav__backdrop--link">Sign Up</a>  </li>
+       
+      </ul>
+
+       </div>
+
+        </nav>
+           </div>
+        <header class="sect1__header">
           <div class="sect1__div">
-            <h1 class="sect1__h1">Beautiful React <br> Templates <span class="purple">for you.</span></h1>
+            <h1 class="sect1__h1">Beautiful React  Templates <span class="purple">for you.</span></h1>
             <p class="sect1__p1">Our templates are easy to set up, understand and customize.
             
-              <br>Fully modular components with a variety of pages and 
-              <br>components.</p>
+             Fully modular components with a variety of pages and 
+              components.</p>
 
               <form class="form1">
                 <input class="form__email" type="email" placeholder="Your E-mail Address">
@@ -75,15 +99,13 @@
               </form>
               <div class="sect1__pt2">
               <p class="sect1__p2">OUR TRUSTED CUSTOMERS</p>
-              <div class="sect1__brands">
-              <i class="fa-brands fa-wizards-of-the-coast brands"></i>
-              <i class="fa-brands fa-the-red-yeti brands"></i>
-              <i class="fa-solid fa-face-grin-squint-tears brands"></i>
+              <div >
+              <img class="sect1__brands" src="images/sect2_logos.png">
               </div>
               </div>
           </div>
           <figure>
-            <img  class="sect1__img" src="images/undraw_deploy-globally_2k9s.svg">
+            <img  class="sect1__img" src="images/sect2_img.svg">
           </figure>
         </header>
       </header>
@@ -107,7 +129,7 @@
         
         <div class="sect3__secure">
           <figure>
-            <i class="fa-solid fa-shield icon__secure"></i>
+            <img class="icon__secure" src="images/shield-icon.daefe14b320b14fbd9cbd18908ac93ec.svg">
           </figure>
           <div class="sect3__box">
           <h3 class="sect3__h3">Secure</h3>
@@ -117,7 +139,7 @@
 
         <div class="sect3__secure">
           <figure>
-            <i class="fa-solid fa-headset icon__secure"></i>
+            <img class="icon__secure" src="images/icon_support.svg">
           </figure>
           <div class="sect3__box">
           <h3 class="sect3__h3">24/7 Support</h3>
@@ -127,17 +149,17 @@
 
         <div class="sect3__secure">
           <figure>
-            <i class="fa-solid fa-sliders icon__secure"></i>
+            <img class="icon__secure icon__custo" src="images/icon_sliders.svg">
           </figure>
           <div class="sect3__box">
-          <h3 class="sect3__h3">Customizable</h3>
-            <p class="sect3__p2">Create unique layouts that demand attention!!!</p>
+          <h3 class="sect3__h3 sect3__h3--custo">Customizable</h3>
+            <p class="sect3__p2 sect3__p2--custo">Create unique layouts that demand attention!!!</p>
             </div>
         </div>
 
-        <div class="sect3__secure"> 
+        <div class="sect3__secure "> 
           <figure>
-            <i class="fa-regular fa-handshake icon__secure bottom__row--icon"></i>
+            <img class="icon__secure bottom__row--icon" src="images/icon_sect3_reliable.svg">
           </figure>
           <div class="sect3__box bottom__row">
           <h3 class="sect3__h3">Reliable</h3>
@@ -145,9 +167,9 @@
             </div>
         </div>
 
-        <div class="sect3__secure">
+        <div class="sect3__secure ">
           <figure>
-            <i class="fa-solid fa-bolt-lightning icon__secure bottom__row--icon"></i>
+           <img class="icon__secure bottom__row--icon" src="images/icon_lightning.svg">
           </figure>
           <div class="sect3__box bottom__row">
           <h3 class="sect3__h3">Fast</h3>
@@ -155,9 +177,9 @@
             </div>
         </div>
 
-        <div class="sect3__secure">
+        <div class="sect3__secure ">
           <figure>
-            <i class="fa-solid fa-wind icon__secure bottom__row--icon"></i>
+            <img class="icon__secure bottom__row--icon" src="images/simple-icon.673b7e1750b2a4ef32907fc164828d00.svg">
           </figure>
           <div class="sect3__box bottom__row">
           <h3 class="sect3__h3">Easy</h3>
@@ -179,8 +201,8 @@
     <section class="sect4__full">
       <div class="sect4__container">
         <h3 class="sect4__h3 purple">QUALITY WORK</h3>
-        <h1 class="sect4__h1">Designed & Developed 
-          <br>by <span class="purple">Professionals.</span></h1>
+        <h1 class="sect4__h1">Designed & <br> Developed 
+          by <span class="purple">Professionals.</span></h1>
         <p class="sect3__p2 sect4__p1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio ipsum et sapiente quasi inventore fuga est reiciendis commodi dolores voluptate quis maiores quas vel, aliquam veritatis iusto? In, voluptatem optio!
 
         </p>
@@ -188,7 +210,7 @@
 
       </div>
       <figure>
-        <img src="images/image.png" class="sect4__img">
+        <img src="images/sect1-2_screenshot.png" class="sect4__img">
       </figure>
     </section>
   </div>
@@ -199,7 +221,7 @@
   <div >
     <section class="sect5">
       <figure>
-        <img src="images/undraw_online-tacticos_w1mi.svg" class="sect5__img">
+        <img src="images/sect1-2_screenshot_on_monitor.png" class="sect5__img">
       </figure>
 
      <div class="sect5__pt2">
@@ -253,7 +275,7 @@
         <h1 class="sect6__h1"> We Always Abide by 
           <br>Our <span class="purple">Principles.</span></h1>
         
-        <p class="sect6__full-para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus, voluptate nobis? Maiores beatae ad aperiam suscipit aut, natus aliquid quae necessitatibus quisquam nemo? Repellendus est sunt voluptatibus, minus earum animi.</p>
+        <p class="sect6__full--para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus, voluptate nobis? Maiores beatae ad aperiam suscipit aut, natus aliquid quae necessitatibus quisquam nemo? Repellendus est sunt voluptatibus, minus earum animi.</p>
 
         
         <div class="part2__split">
@@ -265,14 +287,14 @@
           </div>
           <div>
             <p class="sect6__para">We promise to offer you the best rate we can - at par with 
-              <br>the industry standard.</p>
+              the industry standard.</p>
           </div>
         </div>
 
         <div>
           <div class="sect6__pt1--pt2">
             <i class="fa-solid fa-briefcase bicon"></i>
-            <h3 class="afford">Professionalism</h3>
+            <h3 class="afford2">Professionalism</h3>
           </div>
           <div>
             <p class="sect6__para">We assure you that our templates are designed and created by professional designers.</p>
@@ -288,7 +310,7 @@
         
         
         <figure>
-          <img src="images/undraw_thumbs-up_f300.svg " class="sect6__img">
+          <img src="images/sect6_img.svg" class="sect6__img">
         </figure>
         
         
@@ -338,7 +360,7 @@
           <h6 class="card2__l6">15 Landing Pages</h6>
           <h6 class="card2__l7">22 Internal Pages</h6>
           <h6 class="card2__l8">Priority Assistance</h6>
-          <hr class="horizontal-line2">
+          <hr class="horizontal2-line2">
           <button class="card2__l9">Buy Now</button>
         </div>
         
@@ -377,7 +399,7 @@
     <section class="sect8">
       
       <figure>
-        <img src="images/undraw_winner_x40e (1).svg" class="sect8__img">
+        <img src="images/sect8_img.svg" class="sect8__img">
       </figure>
 
       <div class="sect8__pt2">
@@ -667,6 +689,8 @@
        
     
   </div>
+
+
  </div>
 
 
